@@ -203,6 +203,13 @@ const GENERAL_MCP_SERVERS: readonly McpCatalogServer[] = [
 		description: "Search Backboard documentation",
 		url: "https://backboard-docs.docsalot.dev/api/mcp",
 	}),
+	remoteServer({
+		name: "health-vietnam",
+		title: "Health Vietnam",
+		category: "Remote Servers",
+		description: "Evidence-based health guides and WHO Asia-Pacific clinical calculators",
+		url: "https://healthvietnam.com/mcp",
+	}),
 ];
 
 const CLAUDE_REMOTE_MCP_SERVERS: readonly McpCatalogServer[] = [
